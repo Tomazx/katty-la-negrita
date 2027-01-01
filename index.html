@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<title>Katty La Negrita, Guanaqueros</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Katty La Negrita, restaurante de pescados, mariscos y empanadas con vista a la bahía de Guanaqueros. Reservas, horario y cómo llegar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#35122f;--vino:#5c1a3f;--coral:#c9341f;--ocaso:#ff9f5a;--sol:#ffd27a;--ink:#2b1027;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caprasimo,Cooper Black,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,54px)}h3{font-size:clamp(24px,2.4vw,30px)}
+p{margin:0;max-width:58ch}a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(52px,7vw,96px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--noche);color:#fff;padding:0 max(5vw,18px)}
+nav .in{display:flex;align-items:center;gap:0 24px}
+nav a{text-decoration:none;font-weight:600;min-height:52px;display:flex;align-items:center;white-space:nowrap}
+nav a:hover{text-decoration:underline}nav a:first-child{font:400 20px Caprasimo,Georgia,serif;margin-right:auto;color:var(--sol)}
+.hero{background:var(--noche);color:#fff}
+.hero .in{position:relative;padding:clamp(26px,3vw,44px) max(5vw,18px) 0;max-width:calc(1160px + 10vw);display:grid;grid-template-columns:minmax(0,auto) minmax(0,360px);justify-content:space-between;gap:20px 40px;align-items:end}
+h1{font-size:clamp(44px,8.6vw,122px);line-height:.96;letter-spacing:-.015em}h1 span{display:block;white-space:nowrap;color:var(--ocaso)}
+.hero p{font-size:clamp(18px,1.6vw,21px);margin-bottom:22px}
+.hero svg{display:block;width:100%;height:clamp(320px,42vw,600px);margin-top:clamp(-90px,-5vw,-20px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:99px;background:var(--coral);color:#fff;font:700 17px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#a32413}.btn.b{background:#fff;color:var(--ink)}.btn.b:hover{background:var(--sol)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--sol)}
+.platos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}
+.platos svg{display:block;width:100%;height:auto;margin-bottom:18px}.platos p{margin-top:8px}
+.mas{margin-top:clamp(36px,5vw,60px);border-top:3px solid var(--ink);padding-top:22px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.mas p{font:400 clamp(21px,2.3vw,29px)/1.3 Caprasimo,Georgia,serif;max-width:30ch}
+.casa{background:var(--ocaso)}.casa .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,90px)}
+.casa dl{margin:0;display:grid;gap:22px}.casa dt{font:400 24px Caprasimo,Georgia,serif}.casa dd{margin:4px 0 0}
+.notas{display:flex;flex-wrap:wrap;gap:24px 48px;margin-top:28px}.notas strong{display:block;font:400 clamp(60px,8vw,104px)/1.2 Caprasimo,Georgia,serif;font-variant-numeric:lining-nums}
+.notas a{font-weight:600;display:inline-block;padding:8px 0}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,6vw,90px)}
+.res{background:var(--vino);color:#fff}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}label{font-weight:600;display:grid;gap:6px}.full{grid-column:1/-1}
+input{width:100%;min-height:50px;padding:10px 14px;border:0;border-radius:10px;background:#fff;color:var(--ink);font:400 17px Figtree,system-ui,sans-serif}
+.msg{background:#dff5d2;color:#15301a;border-radius:16px 16px 4px 16px;padding:18px 20px;white-space:pre-line;margin:20px 0 14px;overflow-wrap:anywhere}
+.estado{display:block;font-weight:700;color:var(--coral);margin:12px 0 18px}
+.filas{margin:20px 0 0}.filas div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid #dccbd6}.filas dt{font-weight:600}.filas dd{margin:0;text-align:right}.filas .hoy{font-weight:700;color:var(--coral)}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:36px}.galeria:empty{display:none}.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+footer{background:var(--noche);color:#fff}
+@media(max-width:760px){.hero .in,.casa .in,.dos{grid-template-columns:minmax(0,1fr)}nav .x{display:none}
+.platos{grid-template-columns:minmax(0,1fr);gap:30px}.platos article{display:grid;grid-template-columns:112px minmax(0,1fr);gap:0 18px;align-items:center}.platos svg{margin:0;grid-row:1/3}.platos h3{align-self:end}.platos p{align-self:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><div class="in"><a href="#inicio">Katty La Negrita</a><a class="x" href="#cocina">La cocina</a><a class="x" href="#visita">Horario y cómo llegar</a><a href="#reservas">Reservas</a></div></nav>
+
+<header class="hero" id="inicio"><div class="in"><h1>Katty <span>La Negrita</span></h1><div><p>Pescados, mariscos y empanadas bien rellenas, con vista a la bahía de Guanaqueros.</p><div class="btns"><a class="btn" href="#reservas">Reservar mesa</a><a class="btn b" href="tel:+56941258416">Llamar</a></div></div></div>
+<svg viewBox="0 0 1400 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustración: la bahía de Guanaqueros al atardecer, con botes de pesca, vista desde una mesa con empanadas y un sour">
+<defs><linearGradient id="cielo" x2="0" y2="1"><stop stop-color="#35122f"/><stop offset=".3" stop-color="#8a2447"/><stop offset=".66" stop-color="#ec6a43"/><stop offset="1" stop-color="#ffc276"/></linearGradient>
+<linearGradient id="mar" x2="0" y2="1"><stop stop-color="#e8744f"/><stop offset=".35" stop-color="#8f2f55"/><stop offset="1" stop-color="#3d1638"/></linearGradient>
+<g id="bote"><path d="M-62 0Q0 16 66-10L48 24H-44Z"/><path d="M-20 0V-26H14V-2Z"/><path d="M-3-26V-62" stroke="currentColor" stroke-width="4"/></g>
+<g id="emp"><path fill="#d98a3a" d="M-98 30Q-92-62 0-66Q92-62 98 30Q0 62-98 30Z"/><path fill="#efb25e" d="M-80 18Q-72-50 0-54Q70-50 80 16Q0 38-80 18Z"/><path fill="none" stroke="#b5652a" stroke-width="5" stroke-linecap="round" d="M-88 20l10 8M-66 26l8 10M-42 31l6 10M-16 33l4 11M12 33l-2 11M38 31l-5 10M62 26l-7 10M86 19l-9 9"/><path fill="none" stroke="#c97b33" stroke-width="5" stroke-linecap="round" d="M-30-26q12-8 26-6M16-14q14-2 24 6"/></g></defs>
+<path fill="url(#cielo)" d="M0 0H1400V330H0Z"/>
+<circle cx="470" cy="262" r="62" fill="#ffe3a0"/>
+<path fill="#a8324a" d="M0 196C90 176 190 168 290 204S420 268 560 300S700 326 740 332H0Z"/><path fill="#6b1d42" d="M0 250C120 232 230 262 330 290S520 322 600 332H0Z"/>
+<path fill="#c9504a" d="M960 332C1080 304 1210 312 1400 284V332Z"/>
+<path fill="url(#mar)" d="M0 330H1400V600H0Z"/>
+<g stroke="#ffd27a" stroke-width="6" stroke-linecap="round" opacity=".85"><path d="M420 346h100M440 364h74M402 384h120M446 406h60"/></g>
+<g stroke="#e58a6a" stroke-width="4" stroke-linecap="round" opacity=".55"><path d="M90 372h90M220 420h70M640 356h80M820 392h110M1180 362h90M1040 430h80M640 440h60"/></g>
+<g fill="#2b1027" color="#2b1027"><use href="#bote" x="690" y="384"/><use href="#bote" transform="translate(890 362) scale(.66)"/><use href="#bote" transform="translate(300 398) scale(-.8 .8)"/><use href="#bote" transform="translate(1110 388) scale(.85)"/></g>
+<path fill="#fff" d="M0 506H1400V600H0Z"/><path fill="#c9341f" d="M0 506H1400V520H0ZM0 532H1400V538H0Z"/>
+<ellipse cx="700" cy="556" rx="270" ry="30" fill="#2b1027" opacity=".18"/><ellipse cx="700" cy="544" rx="258" ry="30" fill="#f4e6ee"/><ellipse cx="700" cy="538" rx="206" ry="19" fill="#fff"/>
+<use href="#emp" transform="translate(612 496) rotate(-7)"/><use href="#emp" transform="translate(792 496) rotate(8)"/><use href="#emp" transform="translate(700 482) scale(1.06)"/>
+<g transform="translate(-76 0)"><ellipse cx="1010" cy="566" rx="62" ry="10" fill="#2b1027" opacity=".18"/><path fill="#fff" opacity=".45" d="M966 384H1054L1040 498Q1010 516 980 498Z"/><path fill="#f3d968" d="M970 414H1050L1040 496Q1010 512 980 496Z"/><path fill="#fff8e2" d="M967 392H1053L1050 418Q1010 428 970 418Z"/><path fill="#d9bccb" d="M1004 506h12v46h34v10H970v-10h34Z"/><g fill="#a4532a"><circle cx="1000" cy="401" r="4"/><circle cx="1012" cy="407" r="4"/><circle cx="1023" cy="400" r="4"/></g>
+<path fill="#7fae3b" d="M1034 398a26 26 0 0 1 44-28Z"/><path fill="#d9ec9c" d="M1041 394a18 18 0 0 1 30-19Z"/>
+</g>
+</svg></header>
+
+<main>
+<section class="band" id="cocina"><div class="in"><h2>Para llegar con hambre</h2><p style="margin-top:14px;font-size:19px">Platos contundentes, de los que se ponen al medio y se comparten.</p>
+<div class="platos">
+<article><svg viewBox="0 0 320 240" aria-hidden="true"><rect width="320" height="240" rx="18" fill="#ffd27a"/><ellipse cx="160" cy="186" rx="132" ry="26" fill="#fff"/><use href="#emp" transform="translate(106 150) rotate(-12) scale(.78)"/><use href="#emp" transform="translate(206 148) rotate(9) scale(.9)"/></svg><h3>Empanadas</h3><p>Masa rica y mucho relleno, con variedad para elegir.</p></article>
+<article><svg viewBox="0 0 320 240" aria-hidden="true"><rect width="320" height="240" rx="18" fill="#ff9f5a"/><ellipse cx="160" cy="178" rx="136" ry="34" fill="#5c1a3f"/><ellipse cx="160" cy="166" rx="136" ry="40" fill="#a8324a"/><ellipse cx="160" cy="162" rx="116" ry="31" fill="#f3d9a8"/>
+<g fill="#2b1027"><path d="M70 150q18-44 54-26q-4 38-54 26Z"/><path d="M196 124q40-22 56 20q-38 20-56-20Z"/></g><g fill="#ff8a3c"><path d="M82 146q14-28 36-17q-4 24-36 17Z"/><path d="M206 128q28-12 37 13q-26 10-37-13Z"/></g>
+<path fill="none" stroke="#e8553a" stroke-width="17" stroke-linecap="round" d="M138 162q-8-40 26-40q30 2 22 34"/><path fill="none" stroke="#ffb39a" stroke-width="4" d="M134 146l12 4M143 128l8 9M164 117l1 11M184 126l-8 7"/>
+<g fill="#fff" stroke="#d6b7a0" stroke-width="3"><path d="M96 176q0-26 28-26t28 26q-28 14-56 0Z"/><path d="M190 178q0-24 26-24t26 22q-26 14-52 2Z"/></g><path fill="none" stroke="#d6b7a0" stroke-width="3" d="M110 178l6-24M124 180v-28M138 178l-6-24M204 180l6-24M218 180l1-24M232 177l-6-20"/><g fill="#5c9440"><circle cx="160" cy="176" r="5"/><circle cx="176" cy="184" r="4"/><circle cx="84" cy="166" r="4"/></g></svg><h3>Jardín de mariscos</h3><p>La fuente surtida de la casa, buena para dos.</p></article>
+<article><svg viewBox="0 0 320 240" aria-hidden="true"><rect width="320" height="240" rx="18" fill="#8a2447"/><ellipse cx="160" cy="170" rx="136" ry="44" fill="#fff"/><ellipse cx="160" cy="166" rx="116" ry="34" fill="#dcebf0"/>
+<g id="ost"><path fill="#6e5a66" d="M42 150q4-46 50-44q44 6 38 46q-12 34-50 30q-36-4-38-32Z"/><path fill="#f6eef0" d="M52 148q4-34 40-32q34 5 29 36q-10 24-38 21q-28-3-31-25Z"/><path fill="#cdb5a8" d="M64 148q6-20 28-18q20 4 17 21q-8 14-24 12q-18-2-21-15Z"/><circle cx="84" cy="146" r="6" fill="#fff"/></g><use href="#ost" x="74" y="18"/><use href="#ost" x="148" y="-2"/>
+<path fill="#f4c630" d="M134 126a28 28 0 0 1 54-8Z"/><path fill="#fff3b8" d="M142 122a20 20 0 0 1 38-6Z"/></svg><h3>Ostras</h3><p>Frescas, o con queso de cabra si quieres probar algo distinto.</p></article></div>
+<div class="galeria" id="galeria"></div>
+<div class="mas"><p>También caldillo de congrio, locos, salmón y pollo a la diabla.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/56941258416?text=Hola%2C%20quiero%20saber%20qu%C3%A9%20platos%20tienen%20hoy.">Preguntar qué hay hoy</a></div></div></section>
+
+<section class="casa band"><div class="in"><div><h2>Lo que dicen las mesas</h2><div class="notas"><div><strong>4,6</strong>en Google, con 501 reseñas</div><div><strong>4,7</strong>en Tripadvisor, con 15 reseñas<br><a target="_blank" rel="noopener" href="https://www.tripadvisor.com/Restaurant_Review-g2020073-d24173807-Reviews-Katty_La_Negrita-Guanaqueros_Coquimbo_Region.html">Ver las reseñas</a></div></div></div>
+<dl><div><dt>Un sour de bienvenida</dt><dd>O un jugo natural, por cuenta de la casa.</dd></div><div><dt>La bahía al frente</dt><dd>Estamos una cuadra más arriba de la avenida principal, y desde ahí se ve la playa.</dd></div><div><dt>Estacionamiento propio</dt><dd>Para venir en auto sin dar vueltas por el centro.</dd></div></dl></div></section>
+
+<section class="band res" id="reservas"><div class="in dos"><div><h2>Reserva tu mesa</h2><p style="margin-top:14px">Completa los datos y se abre WhatsApp con el mensaje listo para enviar.</p>
+<form id="f"><label class="full">Nombre<input id="n" required autocomplete="name"></label><label>Fecha<input id="d" type="date" required></label><label>Hora<input id="h" type="time" required></label><label class="full">Personas<input id="p" type="number" min="1" max="40" value="2" required></label><button class="btn full">Reservar por WhatsApp</button></form></div>
+<div><h3>Tu mensaje</h3><div class="msg" id="m" aria-live="polite">Hola, quiero reservar una mesa en Katty La Negrita.</div><p>¿Prefieres hablar? Llámanos al <a href="tel:+56941258416">+56 9 4125 8416</a></p></div></div></section>
+
+<section class="band" id="visita"><div class="in dos"><div><h2>Horario</h2><span class="estado" id="e"></span><dl class="filas" id="hs"></dl></div>
+<div><h2>Cómo llegar</h2><dl class="filas"><div><dt>Dirección</dt><dd>Avenida El Ocaso 2920 A, Guanaqueros</dd></div><div><dt>Referencia</dt><dd>Una cuadra más arriba de la avenida principal</dd></div><div><dt>Teléfono</dt><dd><a href="tel:+56941258416">+56 9 4125 8416</a></dd></div><div><dt>Instagram</dt><dd><a target="_blank" rel="noopener" href="https://www.instagram.com/restaurant_lanegrita/">@restaurant_lanegrita</a></dd></div></dl>
+<p style="margin-top:26px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restaurante%20Katty%20La%20Negrita%20Guanaqueros">Abrir en Google Maps</a></p></div></div></section>
+</main>
+<footer class="band" style="padding-block:44px"><div class="in"><h3>Katty La Negrita</h3><p style="margin-top:10px">Avenida El Ocaso 2920 A, Guanaqueros</p></div></footer>
+<script>{
+// FOTOS: agrega aquí las fotos del local, por ejemplo {src:"fotos/empanadas.jpg",alt:"Empanadas"}
+const FOTOS=[];
+// HORARIO: 0 = domingo; null = cerrado
+const A=["10:30","21:00"],HORAS=[A,A,A,A,A,A,A],DIAS=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const $=i=>document.getElementById(i);
+for(const f of FOTOS){const i=new Image();i.src=f.src;i.alt=f.alt;i.loading="lazy";$("galeria").append(i)}
+const q=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"America/Santiago",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const fecha=`${q.year}-${q.month}-${q.day}`,dia=v=>new Date(v+"T12:00").getDay(),hoy=dia(fecha),hora=`${q.hour}:${q.minute}`,t=HORAS[hoy];
+$("hs").innerHTML=[1,2,3,4,5,6,0].map(i=>`<div${i==hoy?' class="hoy"':""}><dt>${DIAS[i]}</dt><dd>${HORAS[i]?HORAS[i].join(" a "):"Cerrado"}</dd></div>`).join("");
+$("e").textContent=!t?"Hoy está cerrado":hora<t[0]?`Hoy abre a las ${t[0]}`:hora<t[1]?`Abierto ahora, hasta las ${t[1]}`:"Ya cerró por hoy";
+$("d").min=fecha;
+const revisar=()=>{const v=$("d").value,r=v&&HORAS[dia(v)],h=$("h").value;
+$("d").setCustomValidity(v&&!r?"Ese día el local está cerrado. Elige otro.":"");
+$("h").setCustomValidity(r&&h&&(h<r[0]||h>=r[1])?`Ese día atendemos de ${r[0]} a ${r[1]}.`:v==fecha&&h&&h<=hora?"Esa hora ya pasó. Elige una más tarde.":"")};
+const armar=()=>{const v=$("d").value,d=v&&new Date(v+"T12:00").toLocaleDateString("es-CL",{weekday:"long",day:"numeric",month:"long"}),n=$("n").value.trim();
+return ["Hola, quiero reservar una mesa en Katty La Negrita.",n&&"Nombre: "+n,d&&"Día: "+d,$("h").value&&"Hora: "+$("h").value,$("p").value&&"Personas: "+$("p").value].filter(Boolean).join("\n")};
+const pinta=()=>{revisar();$("m").textContent=armar()};$("f").addEventListener("input",pinta);pinta();
+$("f").onsubmit=ev=>{ev.preventDefault();window.open("https://wa.me/56941258416?text="+encodeURIComponent(armar()),"_blank","noopener")};
+}</script>
+</body></html>
